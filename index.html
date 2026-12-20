@@ -93,6 +93,28 @@ body{background:#faf6ef}
 .services-strip{padding:2.1vw 0 1.85vw}
 .service-summary p{line-height:1.42}
 }
+
+/* Smartphone-style WhatsApp enquiry card */
+.hero-phone{position:absolute;z-index:4;right:clamp(12px,1.9vw,32px);bottom:clamp(12px,1.65vw,28px);width:clamp(174px,15vw,235px);padding:6px;background:#0d2038;border:2px solid #cb963f;border-radius:25px;box-shadow:0 13px 30px #071b3f55;animation:hero-phone-float 5s ease-in-out infinite;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.hero-phone-screen{overflow:hidden;border-radius:18px;background:#faf8f3;color:#14251f}
+.hero-phone-notch{height:15px;display:flex;align-items:center;justify-content:center;background:#faf8f3}
+.hero-phone-notch:before{content:"";width:30%;height:4px;background:#192c42;border-radius:8px}
+.hero-phone-head{display:flex;align-items:center;gap:8px;background:#08644f;color:white;padding:8px 10px}
+.hero-phone-avatar{display:grid;place-items:center;flex:none;width:28px;height:28px;background:#fff;color:#08644f;border-radius:50%;font-size:17px;font-weight:700}
+.hero-phone-head strong{display:block;font-size:clamp(12px,1.02vw,15px);line-height:1.2;letter-spacing:.035em}
+.hero-phone-head small{display:block;font-size:9px;line-height:1.25;margin-top:2px;color:#d9f3e5}
+.hero-phone-chat{background:#eee9df;padding:10px;display:flex;flex-direction:column;gap:8px}
+.hero-phone-message{background:#fff;padding:9px 10px;border-radius:3px 11px 11px 11px;color:#1b3028;font-size:clamp(12px,.96vw,14px);line-height:1.4;box-shadow:0 1px 2px #0001}
+.hero-phone-message.reply{align-self:flex-end;background:#dcf8c6;border-radius:11px 3px 11px 11px;max-width:92%}
+.hero-phone-chat a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 5px;background:#0b6b46;color:#fff;border-radius:8px;font-size:clamp(11px,.93vw,13px);font-weight:750;line-height:1.25;transition:background .2s}
+.hero-phone-chat a:hover{background:#084d35}.hero-phone-chat a:focus-visible{outline:3px solid #a66200;outline-offset:2px}
+.hero-phone-home{display:flex;align-items:center;justify-content:center;height:14px;background:#faf8f3}
+.hero-phone-home:before{content:"";width:34%;height:3px;border-radius:6px;background:#16283d}
+@keyframes hero-phone-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(min-width:901px) and (max-width:1100px){.hero-phone{right:10px;bottom:10px;width:174px;padding:5px;border-radius:23px}.hero-phone-chat{padding:8px;gap:6px}.hero-phone-message{padding:7px 8px}.hero-phone-head{padding:6px 8px}.hero-phone-notch,.hero-phone-home{height:12px}}
+@media(min-width:761px) and (max-width:900px){.hero{height:auto;display:grid;grid-template-columns:46% 54%;grid-template-rows:31.315104vw auto}.hero-copy{width:100%;height:100%;padding:2.1vw 0 2vw 5.4vw}.hero-visual{height:31.315104vw;bottom:auto}.hero-phone{grid-column:1/-1;position:relative;justify-self:center;right:auto;bottom:auto;width:230px;margin:19px 0 23px;animation:none}.hero-phone-message{font-size:14px}.hero-phone-chat a{font-size:13px}}
+@media(max-width:760px){.hero-phone{position:relative;right:auto;bottom:auto;width:min(230px,calc(100% - 40px));align-self:center;margin:20px 0 24px;animation:none}.hero-phone-message{font-size:14px}.hero-phone-chat a{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.hero-phone{animation:none}}
 </style>
 </head><body>
 <header class="topbar"><div class="container nav"><a class="brand" href="index.html"><strong>EMGHUB</strong><small>Research &amp; Data Analysis Consultant</small></a><nav class="navlinks">
@@ -105,7 +127,7 @@ body{background:#faf6ef}
 <a data-page="about" href="about.html">About</a>
 <a data-page="contact" href="contact.html">Contact</a>
 </nav></div></header>
-<main><section class="hero" id="home"><div class="hero-copy"><h1>Make Your<br>Research<br>Meaningful<span>.</span></h1><h2>Research design, data analysis and credible insight.</h2><div class="hero-actions"><a class="btn primary" href="services.html">Explore Our Services →</a><a class="btn outline" href="projects.html">View Projects →</a></div></div><figure class="hero-visual"><img src="assets/approved-home-visual.jpg" alt="Three research professionals collaborating on a laptop with data dashboards in the background" fetchpriority="high"></figure></section>
+<main><section class="hero" id="home"><div class="hero-copy"><h1>Make Your<br>Research<br>Meaningful<span>.</span></h1><h2>Research design, data analysis and credible insight.</h2><div class="hero-actions"><a class="btn primary" href="services.html">Explore Our Services →</a><a class="btn outline" href="projects.html">View Projects →</a></div></div><figure class="hero-visual"><img src="assets/approved-home-visual.jpg" alt="Three research professionals collaborating on a laptop with data dashboards in the background" fetchpriority="high"></figure><aside class="hero-phone" aria-label="Contact EMGHUB on WhatsApp"><div class="hero-phone-screen"><div class="hero-phone-notch" aria-hidden="true"></div><div class="hero-phone-head"><span class="hero-phone-avatar" aria-hidden="true">☎</span><div><strong>EMGHUB</strong><small>Research &amp; Data Analysis</small></div></div><div class="hero-phone-chat"><div class="hero-phone-message">Hello! 👋<br>Need help with your research or data analysis?</div><div class="hero-phone-message reply">Let’s discuss your project.</div><a href="https://wa.me/2347030534813?text=Hello%20EMGHUB%2C%20I%20would%20like%20to%20discuss%20my%20research%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp →</a></div><div class="hero-phone-home" aria-hidden="true"></div></div></aside></section>
 <section class="services-strip" aria-label="Core services"><div class="container services-grid">
 <a class="service-summary" href="services.html"><span class="service-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 5 12l15 7 15-7-15-7ZM5 20l15 7 15-7M5 28l15 7 15-7"/></svg></span><div><h2>Research Design</h2><p>Rigorous, fitting and practical study designs that generate reliable evidence for real-world decisions.</p></div></a>
 <a class="service-summary" href="data-analysis.html"><span class="service-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35h30M9 30V22h5v8M18 30V15h5v15M27 30V6h5v24"/></svg></span><div><h2>Data Analysis</h2><p>Robust analysis and clear, actionable insight from your data, using appropriate tools and methods.</p></div></a>
