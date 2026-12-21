@@ -33,7 +33,7 @@ body.mobile-home{background:#faf5ed}
 .mobile-home .mobile-hero-title span{color:#a66200}
 .mobile-home .hero-copy h2{font:500 clamp(15px,4vw,21px)/1.35 system-ui,sans-serif;color:#12263d;padding:0;max-width:100%;margin:0}
 .mobile-home .hero-visual{position:relative;inset:auto;width:100%;height:clamp(155px,40.5vw,300px);min-height:0;clip-path:none;margin:0}
-.mobile-home .hero-visual img{width:149.5618%;height:212.8898%;left:-49.5618%;top:-13.7214%;object-fit:fill}
+.mobile-home .hero-visual img{width:166%;height:212.8898%;left:-66%;top:-13.7214%;object-fit:fill}
 .mobile-home .hero-visual:after{display:none}
 .mobile-home .mobile-hero-actions{display:grid!important;grid-template-columns:1.1fr 1fr;gap:10px;padding:12px 16px 2px}
 .mobile-home .mobile-hero-actions .btn{min-height:48px;padding:10px 7px;font:700 clamp(13px,3.7vw,18px)/1.25 Georgia,serif;border-radius:7px;white-space:normal}
