@@ -1,0 +1,60 @@
+/* EMGHUB mobile-first navigation and homepage. Desktop rules remain untouched. */
+.mobile-app-header,.mobile-app-bottom,.mobile-app-whatsapp,.mobile-hero-title,.mobile-hero-actions,.mobile-services-heading,.mobile-medical-feature{display:none!important}
+@media(max-width:760px){
+html{scroll-padding-top:72px}
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
+body>header:not(.mobile-app-header){display:none!important}
+.mobile-app-header{display:flex!important;position:sticky;top:0;z-index:1000;align-items:center;justify-content:space-between;min-height:62px;padding:9px 18px;background:#faf5ed;color:#081f3e;border-bottom:1px solid #e4d9c9;box-shadow:0 1px 7px #081f3e0c}
+.mobile-app-brand{font:900 30px/.95 Georgia,"Times New Roman",serif;letter-spacing:-1.3px;color:#081f3e;text-decoration:none}
+.mobile-app-brand:after{content:"";display:block;background:#c17b04;height:4px;border-radius:2px;width:56%;margin-top:6px}
+.mobile-app-header .mobile-app-menu{margin:0;padding:0;position:static}
+.mobile-app-menu summary{display:grid;place-items:center;width:44px;height:44px;cursor:pointer;list-style:none;border-radius:8px;color:#081f3e}
+.mobile-app-menu summary::-webkit-details-marker{display:none}
+.mobile-app-menu summary svg{width:27px;height:27px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.mobile-app-menu nav{position:absolute;inset:100% 0 auto;display:flex;flex-direction:column;max-height:calc(100dvh - 140px);overflow:auto;background:#fffdf9;border-bottom:1px solid #d7c7ae;box-shadow:0 12px 20px #081f3e22;padding:8px 18px}
+.mobile-app-menu:not([open]) nav{display:none}
+.mobile-app-menu nav a{display:block;padding:12px 8px;min-height:44px;color:#081f3e;text-decoration:none;font:650 15px/1.35 system-ui,sans-serif;border-bottom:1px solid #eee4d5}
+.mobile-app-menu nav a:last-child{border-bottom:0}
+.mobile-app-menu nav a[aria-current="page"]{color:#995b00;font-weight:800}
+.mobile-app-bottom{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:1000;min-height:62px;padding:6px 4px calc(7px + env(safe-area-inset-bottom,0px));background:#081f3e;color:#fff;box-shadow:0 -3px 16px #081f3e22;border-top:1px solid #203650}
+.mobile-app-bottom a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:49px;color:#fff;text-decoration:none;font:600 11px/1.2 system-ui,sans-serif}
+.mobile-app-bottom a svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mobile-app-bottom a.mobile-app-active{color:#f4b444}
+.mobile-app-bottom a.mobile-app-active svg{stroke-width:2.3}
+.mobile-app-whatsapp{display:grid!important;place-items:center;position:fixed;right:15px;bottom:calc(78px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border:2px solid #fff;border-radius:50%;z-index:999;background:#087c49;color:#fff;box-shadow:0 5px 18px #082b2050;text-decoration:none}
+.mobile-app-whatsapp svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mobile-app-header a:focus-visible,.mobile-app-menu summary:focus-visible,.mobile-app-bottom a:focus-visible,.mobile-app-whatsapp:focus-visible{outline:3px solid #eab550;outline-offset:2px}
+body.mobile-home{background:#faf5ed}
+.mobile-home .hero{display:flex;flex-direction:column;overflow:visible;height:auto;min-height:0;gap:0;background:#faf5ed}
+.mobile-home .hero-copy{width:100%;height:auto;padding:19px 17px 17px}
+.mobile-home .hero-copy>h1:not(.mobile-hero-title),.mobile-home .hero-copy .hero-actions,.mobile-home .hero-phone{display:none!important}
+.mobile-home .hero-copy .mobile-hero-title{display:block!important;line-height:1.03;font-size:clamp(28px,8.35vw,56px);letter-spacing:-.038em;padding:0;margin:0 0 10px;font-weight:900}
+.mobile-home .mobile-hero-title:before{display:none}
+.mobile-home .mobile-hero-title span{color:#a66200}
+.mobile-home .hero-copy h2{font:500 clamp(15px,4vw,21px)/1.35 system-ui,sans-serif;color:#12263d;padding:0;max-width:100%;margin:0}
+.mobile-home .hero-visual{position:relative;inset:auto;width:100%;height:clamp(155px,40.5vw,300px);min-height:0;clip-path:none;margin:0}
+.mobile-home .hero-visual img{width:149.5618%;height:212.8898%;left:-49.5618%;top:-13.7214%;object-fit:fill}
+.mobile-home .hero-visual:after{display:none}
+.mobile-home .mobile-hero-actions{display:grid!important;grid-template-columns:1.1fr 1fr;gap:10px;padding:12px 16px 2px}
+.mobile-home .mobile-hero-actions .btn{min-height:48px;padding:10px 7px;font:700 clamp(13px,3.7vw,18px)/1.25 Georgia,serif;border-radius:7px;white-space:normal}
+.mobile-home .mobile-hero-actions .primary{background:#a66200;border-color:#a66200}
+.mobile-home .services-strip{padding:16px 0 13px;background:#faf5ed}
+.mobile-home .services-strip .container{width:calc(100% - 32px);max-width:none}
+.mobile-home .mobile-services-heading{display:block!important;font-size:27px;letter-spacing:-.03em;margin:0 auto 12px;color:#081f3e}
+.mobile-home .mobile-services-heading:after{content:"";display:block;width:43px;height:3px;border-radius:2px;margin-top:7px;background:#c17b04}
+.mobile-home .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mobile-home .services-grid .service-summary{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:7px;padding:11px 4px;min-height:100px;border:1px solid #e4d9c9;border-radius:10px;background:#fffdf9;box-shadow:0 2px 4px #081f3e0c}
+.mobile-home .service-summary .service-icon{width:40px;height:39px;background:transparent;color:#a66200;border-radius:0}
+.mobile-home .service-summary .service-icon svg{width:34px;height:34px}
+.mobile-home .service-summary h2{font:700 clamp(13px,3.6vw,19px)/1.1 Georgia,serif;letter-spacing:-.025em;margin:0}
+.mobile-home .service-summary p{display:none}
+.mobile-home #projects.content-section{padding:9px 0 26px;background:#faf5ed}
+.mobile-home #projects .section-head h2{font-size:27px}
+.mobile-home #projects .section-head{margin-bottom:12px}
+.mobile-home .mobile-medical-feature{display:block!important;margin:0 0 17px;border:1px solid #e4d9c9;background:#fffdf9;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px #081f3e0b;text-decoration:none}
+.mobile-home .mobile-medical-feature img{width:100%;height:clamp(130px,38vw,225px);object-fit:cover}
+.mobile-home .mobile-medical-feature div{padding:13px 15px}
+.mobile-home .mobile-medical-feature h3{font-size:23px;line-height:1.15;color:#081f3e}
+.mobile-home .mobile-medical-feature span{display:block;margin-top:6px;font-weight:700;font-size:13px;color:#995b00}
+}
+@media(prefers-reduced-motion:reduce){.mobile-app-header *,.mobile-app-bottom *,.mobile-app-whatsapp{animation:none!important;transition:none!important}}
